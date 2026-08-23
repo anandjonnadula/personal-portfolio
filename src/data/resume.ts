@@ -21,7 +21,7 @@ export const profile = {
   githubHandle: "anandjonnadula",
   linkedin: "https://www.linkedin.com/in/anand-jonnadula",
   linkedinHandle: "anand-jonnadula",
-  portrait: "/anand-portrait.webp",
+  portrait: "/my-pic.webp",
   languages: ["English", "Telugu", "Hindi", "German"],
   degree: "B.Tech — Artificial Intelligence & Data Science",
   college: "Vasireddy Venkatadri Institute of Technology",
