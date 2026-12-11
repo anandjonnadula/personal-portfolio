@@ -15,6 +15,7 @@
   --accent-soft: #c9c2ff;
   --glow: #4cd7f6;
   --mint: #5eead4;
+  --rose: #fb7185;
   --edge: rgba(236, 234, 246, 0.08);
   --panel-grad-a: rgba(255, 255, 255, 0.04);
   --panel-grad-b: rgba(255, 255, 255, 0.012);
@@ -30,6 +31,7 @@
   --glare-violet: rgba(139, 123, 255, 0.14);
   --glare-cyan: rgba(76, 215, 246, 0.12);
   --glare-mint: rgba(94, 234, 212, 0.12);
+  --glare-rose: rgba(251, 113, 133, 0.14);
   --halo: rgba(139, 123, 255, 0.16);
   --halo-strong: rgba(139, 123, 255, 0.28);
   --front-glow: rgba(139, 123, 255, 0.55);
@@ -49,6 +51,7 @@
   --accent-soft: #5443dd;
   --glow: #0782a3;
   --mint: #0d9488;
+  --rose: #e11d48;
   --edge: rgba(22, 22, 31, 0.1);
   --panel-grad-a: rgba(255, 255, 255, 0.92);
   --panel-grad-b: rgba(255, 255, 255, 0.6);
@@ -64,6 +67,7 @@
   --glare-violet: rgba(109, 92, 240, 0.26);
   --glare-cyan: rgba(7, 130, 163, 0.2);
   --glare-mint: rgba(13, 148, 136, 0.18);
+  --glare-rose: rgba(225, 29, 72, 0.18);
   --halo: rgba(109, 92, 240, 0.3);
   --halo-strong: rgba(109, 92, 240, 0.45);
   --front-glow: rgba(84, 67, 221, 0.4);
@@ -86,6 +90,7 @@
   --color-accent-soft: var(--accent-soft);
   --color-glow: var(--glow);
   --color-mint: var(--mint);
+  --color-rose: var(--rose);
   --color-edge: var(--edge);
 }
 

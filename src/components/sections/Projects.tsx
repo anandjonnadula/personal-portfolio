@@ -8,12 +8,14 @@ const HUE_GLARE: Record<string, string> = {
   violet: "var(--glare-violet)",
   cyan: "var(--glare-cyan)",
   mint: "var(--glare-mint)",
+  rose: "var(--glare-rose)",
 };
 
 const HUE_TEXT: Record<string, string> = {
   violet: "text-accent",
   cyan: "text-glow",
   mint: "text-mint",
+  rose: "text-rose",
 };
 
 export default function Projects() {
