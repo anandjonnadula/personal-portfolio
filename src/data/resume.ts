@@ -377,6 +377,7 @@ export const projects: Project[] = [
             { value: "65+", label: "REST API endpoints" },
             { value: "4", label: "layered user roles" },
         ],
+        liveUrl: "https://hometown-hub-mu.vercel.app/",
         hue: "rose",
     },
     {
